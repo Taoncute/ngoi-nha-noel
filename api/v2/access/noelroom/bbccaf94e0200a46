@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "data": {
+    "websiteId": "bbccaf94e0200a46",
+    "productType": "noelroom",
+    "configVersion": 1,
+    "sceneVersion": "attic-1",
+    "expiresAt": "2027-01-16T10:41:27.275Z",
+    "createdAt": "2026-12-17T10:41:26.284Z",
+    "showWatermark": false,
+    "wallLines": [
+      "Vinh Manh",
+      "Ngọc Quỳnh"
+    ],
+    "treePhotos": [
+      "./anh/11cCbeud.webp",
+      "./anh/c5Ycq-y3.jpeg",
+      "./anh/DVqgI54p.jpeg",
+      "./anh/FfvpSGdU.webp",
+      "./anh/O4kx4Blm.jpeg",
+      "./anh/OKLsdEy6.jpeg",
+      "./anh/vTfF1XSX.jpeg"
+    ],
+    "globePhoto": "./uploads/noelroom/2TKalwy7K1fnQ1yy3l9bMXxMHfp2/img-mxrfikhj-fefa76d2.webp",
+    "globeChibi": "./uploads/noelroom/2TKalwy7K1fnQ1yy3l9bMXxMHfp2/img-mxrfilk8-d65a0f1f.jpg",
+    "windowWishes": [
+      "Giáng sinh an lành",
+      "Giáng sinh vui vẻ",
+      "yêu em",
+      "Merry christmas"
+    ],
+    "windowPhotos": [
+      "./anh/11cCbeud.webp",
+      "./anh/c5Ycq-y3.jpeg",
+      "./anh/DVqgI54p.jpeg",
+      "./anh/FfvpSGdU.webp",
+      "./anh/O4kx4Blm.jpeg",
+      "./anh/OKLsdEy6.jpeg",
+      "./anh/vTfF1XSX.jpeg"
+    ],
+    "letterGreeting": "Gửi ebe của anh!",
+    "letterBody": "Chúc em:\n\n- Ăn ngon ngủ đủ\n- Kiếm được nhiều tiền\n- Ít gặp chuyện phiền\n- Ngày ngày vui vẻ!\n\nChúc em có một mùa giáng sinh vui vẻ🫶🏻",
+    "letterSignature": "Vinh Manh của em",
+    "cinemaSampleId": "ngu-ngon-v1",
+    "voiceSampleId": "em-nho-anh-qua-v1",
+    "character": "deer",
+    "bgMusic": "https://cdn.dlove.vn/assets/trungthuv2/music/tiktok-7702086771999280404-606347bb6a76.mp3"
+  }
+}
